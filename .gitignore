@@ -1,0 +1,74 @@
+# -----------------------------------------------
+# BÖLÜM 1: HASSAS VERİLER ve API KEY'LER (En Önemli Kısım)
+# -----------------------------------------------
+# Bu dosyalar ASLA public repolara gönderilmemelidir.
+
+# .NET Gizli Anahtarları ve Geliştirme Ayarları
+appsettings.Development.json
+appsettings.Production.json
+appsettings.json               
+secrets.json
+
+# Genel API Key Dosyaları (.env standardı)
+*.env
+.env
+.env.*
+!.env.example
+
+# Google Servisleri (Firebase, Google Maps vb.)
+google-services.json
+GoogleService-Info.plist
+
+# Sertifikalar ve İmza Anahtarları
+*.p12
+*.pem
+*.jks
+*.keystore
+
+# -----------------------------------------------
+# BÖLÜM 2: .NET CORE / MVC
+# -----------------------------------------------
+# Build çıktıları ve geçici dosyalar
+[Oo]bj/
+[Bb]in/
+
+# Veritabanı Geçmişi
+migrations/                    # <-- İSTEK ÜZERİNE EKLENDİ (TAVSİYE EDİLMEZ)
+
+# Visual Studio dosyaları
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Log dosyaları
+*.log
+
+# -----------------------------------------------
+# BÖLÜM 3: FLUTTER
+# -----------------------------------------------
+# Build çıktıları
+build/
+.dart_tool/
+
+# IDE/Editör dosyaları
+.idea/
+*.iml
+
+# Platforma özgü build klasörleri
+android/app/build/
+ios/build/
+
+# Flutter geçici dosyaları
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# -----------------------------------------------
+# BÖLÜM 4: GENEL (İS/Editör)
+# -----------------------------------------------
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db

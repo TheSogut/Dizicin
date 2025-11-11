@@ -1,0 +1,67 @@
+name: dizicin_new
+description: "A new Flutter project."
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_rating_bar: ^4.0.0
+  shared_preferences: ^2.2.0
+  cached_network_image: ^3.2.3
+  cupertino_icons: ^1.0.8
+  intl: ^0.20.2
+  image_picker: ^1.2.0
+  file_picker: ^10.3.2
+  jwt_decoder: ^2.0.1
+  auto_size_text: ^3.0.0
+  google_sign_in: ^6.3.0
+  provider: ^6.0.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+  flutter_image_compress: ^2.1.0
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/logo.png"
+  adaptive_icon_background: "#000000"
+  adaptive_icon_foreground: "assets/icons/logo.png"
+
+flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: AbrilFatface
+      fonts:
+        - asset: assets/fonts/AbrilFatface-Regular.ttf
+    - family: Antonio
+      fonts:
+        - asset: assets/fonts/Antonio-VariableFont_wght.ttf
+    - family: Oswald
+      fonts:
+        - asset: assets/fonts/Oswald-VariableFont_wght.ttf
+
+  assets:
+    - assets/images/logo.png
+    - assets/images/google_icon.png
+    - assets/images/imdb.png
+    - assets/images/cover.jpg
+    - assets/images/post_sample.jpg
+    - assets/images/poster_sample.jpg
+    - assets/images/pp.jpg
+    - assets/images/actor1.jpg
+    - assets/images/actor1cover.jpg
+    - assets/images/actor2.jpg
+    - assets/images/director.jpg
+    - assets/images/writer.jpg
+    - assets/icons/chevron-left-solid-full.svg
